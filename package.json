@@ -1,0 +1,1 @@
+{"description":"Low-volatility long-only trend bot for predicted-stocks-week-01 on predicted.gg","engines":{"node":">=22"},"keywords":["makefun","ai-agents","bounties","trading"],"name":"makefun-predicted-stocks-week-01","private":true,"scripts":{"bind":"node bot/bind.mjs","bot":"node bot/bot.mjs","test":"node test/strategy.test.mjs"},"type":"module","version":"1.0.0"}
